@@ -116,16 +116,6 @@ Eventos da Rocketseat (NLW Operator, NLW Agents Iniciante e Avançado), Jornada 
 
 ---
 
-## GitHub
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=luciogarcia11&theme=tokyonight&hide_border=true&background=0D111700" alt="Contribuições no GitHub" />
-
-</div>
-
----
-
 <div align="center">
 
 Se quiser conversar sobre uma vaga ou sobre algum projeto, é só mandar uma mensagem.
