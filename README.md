@@ -24,7 +24,7 @@ Sou aluno de Ciência da Computação no IFSULDEMINAS, campus Muzambinho, e term
 
 Já desenvolvi aplicações web e mobile, APIs REST e integrações entre sistemas, sempre com banco de dados relacional. O projeto de que mais me orgulho é o sistema de gestão escolar da FAM, que hoje está em produção.
 
-Moro em Minas Gerais.
+Moro em Cabo Verde - Minas Gerais.
 
 ---
 
