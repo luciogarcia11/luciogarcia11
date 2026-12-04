@@ -116,6 +116,20 @@ Eventos da Rocketseat (NLW Operator, NLW Agents Iniciante e Avançado), Jornada 
 
 ---
 
+## Atividade no GitHub
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=luciogarcia11&theme=tokyonight" alt="Resumo do perfil e contribuições no último ano" width="70%"/>
+
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=luciogarcia11&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas nos repositórios" width="70%"/>
+
+<sub>O gráfico mostra as contribuições do último ano. As linguagens são a proporção de código nos meus repositórios públicos e não medem meu nível em cada uma.</sub>
+
+</div>
+
+---
+
 <div align="center">
 
 Se quiser conversar sobre uma vaga ou sobre algum projeto, é só mandar uma mensagem.
