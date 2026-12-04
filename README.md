@@ -51,7 +51,7 @@ Meu nível é intermediário em Python, JavaScript, SQL, Git e Docker, e básico
 
 ### FAM Digital
 
-Sistema de gestão escolar feito em Django para a Fundação de Assistência ao Menor. Tem login, cadastro de alunos e funcionários, turmas, controle de frequência e upload de documentos. Está em produção.
+Sistema de gestão escolar feito em Django para a Frente de Apoio ao Menor. Tem login, cadastro de alunos e funcionários, turmas, controle de frequência e upload de documentos. Está em produção.
 
 ![Python](https://img.shields.io/badge/Python-1f3a8a?style=flat-square&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-0d1b4a?style=flat-square&logo=django&logoColor=white)
