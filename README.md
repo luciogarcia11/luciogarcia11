@@ -10,6 +10,10 @@
 <a href="https://github.com/luciogarcia11"><img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="mailto:luciogarcialeitefilho@gmail.com"><img src="https://img.shields.io/badge/E--mail-1f3a8a?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
 
+<br/>
+
+<img src="https://img.shields.io/badge/Status-Aberto%20a%20oportunidades-6d4fc2?style=for-the-badge" alt="Aberto a oportunidades"/>
+
 </div>
 
 ---
@@ -120,9 +124,8 @@ Eventos da Rocketseat (NLW Operator, NLW Agents Iniciante e Avançado), Jornada 
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=luciogarcia11&theme=tokyonight" alt="Resumo do perfil e contribuições no último ano" width="70%"/>
-
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=luciogarcia11&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas nos repositórios" width="70%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=luciogarcia11&theme=tokyonight" alt="Resumo do perfil e contribuições no último ano" width="390" align="top"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=luciogarcia11&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&locale=pt-br&card_width=390" alt="Linguagens mais usadas nos repositórios" width="390" align="top"/>
 
 <sub>O gráfico mostra as contribuições do último ano. As linguagens são a proporção de código nos meus repositórios públicos e não medem meu nível em cada uma.</sub>
 
